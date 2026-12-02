@@ -1,0 +1,17 @@
+# Deploy on Render (render.com): New > Blueprint > pick this repository.
+# Then set the two secret environment variables in the Render dashboard.
+services:
+  - type: web
+    name: trading-insights-agent
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: AGENT_API_KEY
+        sync: false

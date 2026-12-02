@@ -1,0 +1,17 @@
+# Answers for `mintycode commit` (part 5 of the Agent Builder Day guide).
+# Replace the two values marked CHANGE before you run it.
+artifactName: trading-insights-agent
+artifactType: ai_agent
+version: 1.0.0
+ownerType: individual
+ownerReference: your-mintycode-username          # CHANGE: your Mintycode username
+whatAgentDoes: Analyses weekly ecommerce trading performance (Google Merchandise Store public GA4 data) and writes a short trading commentary - what happened, why, and what to do next - with every number checked against the data.
+whatAgentMustNotDo: Invent, estimate or forecast numbers the tools did not return; present the data as belonging to any company other than the Google Merchandise Store sample; give financial or investment advice; browse the web, read or write files, or run code; change or delete any data.
+inputFormats: [text]
+outputFormats: [text, json]
+sourceCodeVisibility: public
+sourceCodeUrl: https://github.com/symbatuteuliyeva30-byte/trading-insights-agent
+license: MIT
+promptVisibility: public
+executionEndpoint: https://trading-insights-agent.onrender.com/run   # CHANGE: your real URL from Render
+authMethod: api_key
